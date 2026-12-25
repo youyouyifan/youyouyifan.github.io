@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 228" fill="none">
+ <title>The Fano plane, a seven-point matroid</title>
+ <defs>
+  <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse" x="4" y="0"><circle cx="1" cy="1" r=".86" fill="#547ead" opacity=".22"/></pattern>
+  <linearGradient id="paper" x2=".9" y2="1">
+   <stop stop-color="#f4f8fe"/><stop offset="1" stop-color="#e7eff9"/>
+  </linearGradient>
+  <linearGradient id="wash" x2=".6" y2="1"><stop stop-color="#accbed" stop-opacity=".25"/><stop offset="1" stop-color="#679ad3" stop-opacity=".045"/></linearGradient>
+  <circle id="node" r="6.5" fill="#1c477b" stroke="#f0f5fb" stroke-width="1.8"/>
+ </defs>
+ <rect width="320" height="228" fill="url(#paper)"/>
+ <rect width="320" height="228" fill="url(#dots)"/>
+ <g stroke="#325b91" stroke-width="1.9" stroke-linejoin="round">
+  <path d="M160 28 66.469 190H253.531Z" fill="url(#wash)"/>
+  <path d="M160 28V190M66.469 190 206.7655 109M253.531 190 113.2345 109"/>
+  <circle cx="160" cy="136" r="54" fill="url(#wash)"/>
+ </g>
+ <use href="#node" x="160" y="28"/>
+ <use href="#node" x="113.2345" y="109"/>
+ <use href="#node" x="206.7655" y="109"/>
+ <use href="#node" x="66.469" y="190"/>
+ <use href="#node" x="160" y="190"/>
+ <use href="#node" x="253.531" y="190"/>
+ <circle cx="160" cy="136" r="7.3" fill="#d95b49" stroke="#f0f5fb" stroke-width="1.8"/>
+</svg>
