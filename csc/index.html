@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>C.S.C | Fiction by Yifan Huang</title>
+  <meta name="description" content="Read C.S.C, a work of fiction in Chinese by Yifan Huang. An unfamiliar book in Mr. C’s library opens onto a snow-covered mountain.">
+  <meta name="author" content="Yifan Huang">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+  <link rel="preload" href="../fonts/reading-sc.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="../fonts/Lora_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="reader.css">
+  <script>
+    (function() {
+      const page = document.documentElement;
+      page.classList.add('js');
+      try {
+        const size = Number(localStorage.getItem('csc.size'));
+        if (Number.isInteger(size) && size >= 16 && size <= 30) page.style.setProperty('--size',size/16 + 'rem');
+        if (localStorage.getItem('csc.theme')==='night') page.dataset.theme='night';
+      } catch {}
+    })();
+  </script>
+  <script src="reader.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#study">Skip to story</a>
+  <header class="toolbar">
+    <div class="toolbar-inner">
+      <a href="../" class="home" aria-label="Yifan Huang home">
+        <img src="../assets/mark.svg" width="48" height="36" alt="">
+        <span>Yifan Huang</span>
+      </a>
+      <div class="controls">
+        <details id="toc">
+          <summary>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.8M3 12h.8M3 18h.8"/></svg>
+            Contents
+          </summary>
+          <nav class="menu" aria-label="Reading contents">
+            <a href="#top" class="menu-title">C.S.C</a>
+            <a href="#study" lang="zh-Hans">C先生坐在众多藏书之中…</a>
+            <a href="#mountain" lang="zh-Hans">雪山巍巍，部分褐色泥土…</a>
+          </nav>
+        </details>
+        <span class="rule"></span>
+        <div class="scale" role="group" aria-label="Text size">
+          <button type="button" id="smaller" title="Decrease font size" aria-label="Decrease font size">A<span>−</span></button>
+          <button type="button" id="larger" title="Increase font size" aria-label="Increase font size">A<span>+</span></button>
+        </div>
+        <span class="rule"></span>
+        <button type="button" id="night" aria-pressed="false" aria-label="Night mode" title="Night mode">
+          <svg aria-hidden="true" class="moon" viewBox="0 0 24 24"><path d="M20.8 14.2A9 9 0 0 1 9.8 3.1 9.1 9.1 0 1 0 20.8 14.2Z"/></svg>
+          <svg aria-hidden="true" class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="track" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+  </header>
+  <main>
+    <article aria-labelledby="book-title">
+      <header class="frontispiece">
+        <img class="banner" src="../assets/csc.webp" width="2172" height="724" alt="An open book, a mountain in the snow and a cabin beneath the trees." fetchpriority="high">
+        <div class="byline">
+          <div class="genre">Fiction in Chinese</div>
+          <h1 id="book-title">C.S.C</h1>
+          <p>By <a href="../">Yifan Huang</a></p>
+        </div>
+      </header>
+      <div class="reading" lang="zh-Hans">
+        <div class="return" hidden lang="en"><button id="resume" type="button">Continue reading</button><button id="dismiss" aria-label="Clear saved position" title="Clear saved position" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+        <p class="passage" id="study" tabindex="-1"><span class="run">C先生坐在众多藏书之中，有黑塞的《荒原狼》、《德米安》，三岛由纪夫的《春雪》、《潮骚》，还有《蝇王》、《西线无战事》、《卡拉马佐夫兄弟》等。他盘着腿坐在地上，眉头微皱，视线移过这些五颜六色的文学巨著，看到另一个区域里的《组合数学》、《拟阵》、《信息论与网络编码》，神色愈发凝重，视线最终落在墙角的这本《C.S.C》上。</span><span class="run">C先生浅浅一笑，似乎在方寸间窥得天机，寻得宇宙真理。他快步走上前去，灰色蒙肯纸的书皮被薄薄的一层灰尘覆盖，书页的上切口和书脊顶端则沉积着絮状的灰尘。</span><span class="run">C先生努力回忆着这本书购买时的场景，却怎么也想不起来，就像是凭空出现一般。只是不知为何，看到它潜意识里觉得十分亲切和熟悉，却又渺远得似从高维时空嵌入这个世界。</span><span class="run">他摇了摇头，嘟囔了几句。旋即想要伸手去触摸这本书，指尖刚接触到书皮，啪的一声，出现了一点光亮。与普通的静电反应不同，这点光越来越亮，很快湮没了整个书房，刺的C先生睁不开眼。</span></p>
+        <div class="interlude" aria-hidden="true"><span></span></div>
+        <p class="passage" id="mountain" tabindex="-1"><span class="run">雪山巍巍，部分褐色泥土没有被积雪覆盖，而半山腰以下还是郁郁葱葱的橡树和桃树，身处其中全然不知顶端是一片白。这就是C先生睁开眼看到的场景，似进入另一片洞天，难以想象刚才还是充斥着书卷气的静谧书房。</span><span class="run">他挠了挠头，拖着远比往日沉重的双腿向前走。穿过一片刺人的灌木丛，眼前是不知名的白色小花。</span><span class="run">令C先生惊讶的是，在这荒无人烟甚至不确定是否还是在地球的地方竟然有一个不算破旧的小木屋。即使心里清楚住在这种地方的人要么想要远离喧嚣，寻得内心安宁，要么是穷凶极恶之人，也许做过许多歹事，他还是鼓起勇气去往那间屋子以询问这儿的情况。</span><span class="run">从屋子的侧边往门口走时，他发现窗户和窗扉之间已经有了一层薄薄的蜘蛛网，看的出来屋子的主人有一阵没回来了。靠近门口，略显憔悴的木门竟然半掩着，C先生做了一个也许会让自己后悔一辈子的决定，他推开门，想着去看看有没有食物和水，顺便歇息一下。</span><span class="run">刚进门，整个屋子的环境甚是简朴，没有任何多余的家具，靠近门口的地方放着半人高的木桌和两张矮小的木凳。</span></p>
+        <div class="bottom-mark" aria-hidden="true"></div>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <a href="../#interests">Back to Interests</a>
+    <a href="#top">Back to top</a>
+  </footer>
+  <span id="notice" class="sr" aria-live="polite"></span>
+</body>
+</html>
